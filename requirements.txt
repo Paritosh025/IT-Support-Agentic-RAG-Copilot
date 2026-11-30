@@ -1,0 +1,20 @@
+fastapi==0.116.1 # we need fastapi because langchain-core depends on it, but we don't use it directly
+uvicorn[standard]==0.35.0 # for running the FastAPI server, which is required by langchain-core
+jinja2==3.1.6 # for rendering templates in FastAPI, which is required by langchain-core
+python-multipart==0.0.20 # for handling file uploads in FastAPI, which is required by langchain-core
+pydantic-settings==2.10.1 # for managing application settings in FastAPI, which is required by langchain-core
+
+langgraph==1.1.10
+langchain-core==1.6.1
+langchain-community==0.4.2 # to use community-contributed modules and integrations in LangChain, which is required by langchain-core
+langchain-openai==1.6.0
+langchain-tavily==0.2.18
+langchain-pinecone==0.2.13 # for interacting with the Pinecone vector database, which is used for storing and retrieving embeddings in langchain-pinecone
+langchain-text-splitters==1.1.2
+
+pinecone==7.3.0 # for interacting with the Pinecone vector database, which is used for storing and retrieving embeddings in langchain-pinecone
+openai==3.3.1
+
+pypdf==6.16.2 # for working with PDF files, which is used for extracting text from PDFs in langchain-core
+python-docx==1.2.0 # for working with DOCX files, which is used for extracting text from DOCX files in langchain-core
+python-dotenv==1.1.1 # to load environment variables from a .env file, which is used for managing configuration in langchain-core

@@ -4,7 +4,7 @@ from functools import lru_cache # for caching the configuration instance to avoi
 from pathlib import Path # for working with file paths, which is used to locate the .env file
 from pydantic_settings import BaseSettings, SettingsConfigDict # for creating a settings class that can load environment variables and validate their types
 
-BASE_DIR = Path(__file__).resolve().parent[2] # the base directory of the application, which is used to locate the .env file
+BASE_DIR = Path(__file__).resolve().parents[2] # the base directory of the application, which is used to locate the .env file
 
 class Settings(BaseSettings):
     app_name: str = "Enterprise IT Support Agentic RAG Copilot"
